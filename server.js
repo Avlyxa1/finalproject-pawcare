@@ -4,7 +4,7 @@ const app = require("./src/app");
 
 const PORT = process.env.PORT || 3000;
 
-db.connect()
+db.connectDB()
   .then(() => {
     app.listen(PORT, () => {
       console.log(`Server berjalan di http://localhost:${PORT}`);
